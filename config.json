@@ -1,0 +1,8 @@
+{
+  "openai_model": "gpt-4o",
+  "max_tokens_per_call": 4000,
+  "log_level": "INFO",
+  "max_files": 10,
+  "cache_enabled": true,
+  "dry_run": true
+}

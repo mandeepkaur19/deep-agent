@@ -1,0 +1,7 @@
+tavily-python
+openai
+python-dotenv
+requests
+gitpython
+pytest
+pytest-asyncio
